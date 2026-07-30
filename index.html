@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Student Task Manager</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <h2>📚 Student Task Manager</h2>
+
+        <ul>
+          <li><a href="#">Home</a></li>
+
+          <li><a href="#tasks">Tasks</a></li>
+
+          <li><a href="#">About</a></li>
+        </ul>
+
+        <button id="darkModeBtn">🌙 Dark Mode</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Stay Organized & Productive</h1>
+
+      <p>
+        Manage your daily study tasks, deadlines, and stay focused on your
+        goals.
+      </p>
+    </section>
+
+    <section class="task-container" id="tasks">
+      <h2>My Tasks</h2>
+
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter a task" />
+
+        <input type="date" id="dueDate" />
+
+        <button id="addTaskBtn">Add Task</button>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="searchTask" placeholder="🔍 Search tasks..." />
+      </div>
+
+      <div class="filter-buttons">
+        <button id="allBtn">All</button>
+
+        <button id="completedBtn">Completed</button>
+
+        <button id="pendingBtn">Pending</button>
+      </div>
+
+      <div class="task-counter">
+        <p>
+          Total Tasks :
+          <span id="totalTasks">0</span>
+        </p>
+
+        <p>
+          Completed :
+          <span id="completedTasks">0</span>
+        </p>
+
+        <p>
+          Pending :
+          <span id="pendingTasks">0</span>
+        </p>
+      </div>
+
+      <div class="task-list">
+        <ul id="taskList"></ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Student Task Manager | Built with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="javascript/app.js"></script>
+  </body>
+</html>

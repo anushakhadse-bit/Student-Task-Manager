@@ -1,0 +1,326 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f7fb;
+  color: #222;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #2563eb;
+  color: white;
+  flex-wrap: wrap;
+}
+
+nav h2 {
+  font-size: 28px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: yellow;
+}
+
+#darkModeBtn {
+  background: white;
+  color: #2563eb;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#darkModeBtn:hover {
+  transform: scale(1.05);
+}
+
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.hero h1 {
+  font-size: 45px;
+  color: #1e3a8a;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  color: #666;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+body.dark .hero h1 {
+  color: white;
+}
+
+body.dark .hero p {
+  color: #d0d0d0;
+}
+
+.task-container {
+  width: 90%;
+  max-width: 850px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+body.dark .task-container {
+  background: #1f1f1f;
+}
+
+.task-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2563eb;
+}
+
+body.dark .task-container h2 {
+  color: #6ea8fe;
+}
+
+.task-input {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.task-input input {
+  flex: 1;
+  padding: 14px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.task-input button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task-input button:hover {
+  background: #1d4ed8;
+}
+
+.search-box {
+  margin-top: 25px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.filter-buttons button:hover {
+  background: #1d4ed8;
+}
+
+.task-counter {
+  display: flex;
+  justify-content: space-around;
+  background: #edf2ff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.task-counter span {
+  font-weight: bold;
+  color: #2563eb;
+}
+
+body.dark .task-counter {
+  background: #2a2a2a;
+}
+
+.task-list ul {
+  list-style: none;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: #f8f9fa;
+
+  margin-bottom: 15px;
+
+  padding: 18px;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.task-list li:hover {
+  transform: translateY(-3px);
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+body.dark .task-list li {
+  background: #2d2d2d;
+}
+
+.task-info {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.task-name {
+  font-size: 18px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.task-date {
+  margin-top: 6px;
+
+  font-size: 13px;
+
+  color: #666;
+}
+
+body.dark .task-date {
+  color: #bbb;
+}
+
+.completed {
+  text-decoration: line-through;
+
+  color: gray;
+
+  opacity: 0.7;
+}
+
+.task-list button {
+  background: crimson;
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 16px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+}
+
+.task-list button:hover {
+  background: darkred;
+}
+
+footer {
+  margin-top: 50px;
+
+  text-align: center;
+
+  padding: 25px;
+
+  color: #666;
+}
+
+body.dark footer {
+  color: #bbb;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+
+    gap: 20px;
+  }
+
+  nav ul {
+    flex-direction: column;
+
+    align-items: center;
+  }
+
+  .task-input {
+    flex-direction: column;
+  }
+
+  .task-list li {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 15px;
+  }
+
+  .task-list button {
+    width: 100%;
+  }
+
+  .task-counter {
+    flex-direction: column;
+
+    gap: 10px;
+
+    text-align: center;
+  }
+}
